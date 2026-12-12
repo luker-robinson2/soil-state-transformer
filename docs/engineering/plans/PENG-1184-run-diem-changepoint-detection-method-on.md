@@ -2,7 +2,7 @@
 
 Plan `peng-1184-5c519`, approved 2026-12-12 by Luke in the Plan Inbox. Linear: https://linear.app/aiterra-ag/issue/PENG-1184/run-diem-changepoint-detection-method-on-corn-belt-gridded. Built by luke-harness; this file is its record.
 
-**Status:** approved; 3 of 7 items done.
+**Status:** approved; 4 of 7 items done.
 
 Item statuses: `done` = built and its PR opened (the PR column says whether it merged, as GitHub showed it when this file was written); `queued`, `building`, `waiting`, `parked` = not built yet; `dropped` = not built, by decision.
 
@@ -25,7 +25,7 @@ Builds Diem's 2026 changepoint test into GeoSoil as a small tested module. It ch
 | 2 | precip_homog: region masks and GHCN-Daily COOP reference series | done | https://github.com/luker-robinson2/soil-state-transformer/pull/6 (open, not merged) |
 | 3 | precip_homog: product fetchers A (PRISM AN, PRISM LT, nClimGrid, TerraClimate) as regional area-means | done | https://github.com/luker-robinson2/soil-state-transformer/pull/6 (open, not merged) |
 | 4 | precip_homog: product fetchers B (Daymet, gridMET, CHIRPS, NASA POWER) | queued |  |
-| 5 | precip_homog: run CLI producing break, trend and combination tables plus residual-mass figures | queued |  |
+| 5 | precip_homog: run CLI producing break, trend and combination tables plus residual-mass figures | done | https://github.com/luker-robinson2/soil-state-transformer/pull/6 (open, not merged) |
 | 6 | Replicate Diem's SE-US result, then run the Corn Belt screen and write the findings note | queued |  |
 | 7 | Decision note: what Corn Belt precipitation breaks mean for GeoSoil and Soilmetrix features | queued |  |
 
