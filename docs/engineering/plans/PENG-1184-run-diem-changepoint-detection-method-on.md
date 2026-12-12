@@ -2,7 +2,7 @@
 
 Plan `peng-1184-5c519`, approved 2026-12-12 by Luke in the Plan Inbox. Linear: https://linear.app/aiterra-ag/issue/PENG-1184/run-diem-changepoint-detection-method-on-corn-belt-gridded. Built by luke-harness; this file is its record.
 
-**Status:** approved; 1 of 7 items done.
+**Status:** approved; 2 of 7 items done.
 
 Item statuses: `done` = built and its PR opened (the PR column says whether it merged, as GitHub showed it when this file was written); `queued`, `building`, `waiting`, `parked` = not built yet; `dropped` = not built, by decision.
 
@@ -23,7 +23,7 @@ Builds Diem's 2026 changepoint test into GeoSoil as a small tested module. It ch
 |---|---|---|---|
 | 1 | precip_homog: Diem changepoint statistics core (residual-mass, Mann-Whitney scan, Kendall-Theil) | queued |  |
 | 2 | precip_homog: region masks and GHCN-Daily COOP reference series | done | https://github.com/luker-robinson2/soil-state-transformer/pull/6 (open, not merged) |
-| 3 | precip_homog: product fetchers A (PRISM AN, PRISM LT, nClimGrid, TerraClimate) as regional area-means | queued |  |
+| 3 | precip_homog: product fetchers A (PRISM AN, PRISM LT, nClimGrid, TerraClimate) as regional area-means | done | https://github.com/luker-robinson2/soil-state-transformer/pull/6 (open, not merged) |
 | 4 | precip_homog: product fetchers B (Daymet, gridMET, CHIRPS, NASA POWER) | queued |  |
 | 5 | precip_homog: run CLI producing break, trend and combination tables plus residual-mass figures | queued |  |
 | 6 | Replicate Diem's SE-US result, then run the Corn Belt screen and write the findings note | queued |  |
@@ -49,6 +49,8 @@ Repo luker-robinson2/soil-state-transformer (GeoSoil), base branch main. Context
 Tests in tests/test_precip_homog_stats.py using synthetic series only (no network): (a) a 45-year series 1980-2024 = reference*1.0 + noise(sd 20mm, fixed seed) + a +60mm step from 2008 is detected with break_year in 2007..2009, direction 'wetter', significant; (b) a series with no step is not significant at 0.01 for a fixed seed; (c) candidates closer than 8 years to either end are never returned; (d) kendall_theil on a linear 3 mm/yr series returns ~30 mm/decade and significant, on a flat series not significant; (e) residual_mass of product == a*reference + b ends near 0 everywhere; (f) combinations of 4 inputs yields 6+4+1 = 11 keys. Acceptance: `.venv/bin/python -m pytest -q tests` passes. Small diff, no new dependencies (scipy, numpy, pandas already in requirements).
 
 Item 1 of approved plan `peng-1184-5c519` on PENG-1184.
+
+--- Stranded work rescued 2026-12-12: 0 changed/untracked file(s), 1 unpushed commit(s) on luke/peng-1184-precip-homog-region-masks-and-ghcn-daily with no live owner. It is saved at refs/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b (bundle /home/luke/.local/state/luke-harness/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b.bundle). Finish it from there (git checkout refs/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b -- .), or close it with a reason. ---
 
 </details>
 
@@ -92,6 +94,8 @@ Tests tests/test_precip_homog_products.py, offline: write tiny synthetic GeoTIFF
 
 Item 3 of approved plan `peng-1184-5c519` on PENG-1184.
 
+--- Stranded work rescued 2026-12-12: 0 changed/untracked file(s), 1 unpushed commit(s) on luke/peng-1184-precip-homog-region-masks-and-ghcn-daily with no live owner. It is saved at refs/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b (bundle /home/luke/.local/state/luke-harness/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b.bundle). Finish it from there (git checkout refs/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b -- .), or close it with a reason. ---
+
 </details>
 
 <details><summary>4. precip_homog: product fetchers B (Daymet, gridMET, CHIRPS, NASA POWER)</summary>
@@ -112,6 +116,8 @@ Repo luker-robinson2/soil-state-transformer (GeoSoil), base branch main. Context
 Tests extend tests/test_precip_homog_products.py offline: a monkeypatched POWER JSON response converts mm/day to monthly mm correctly and tiles a 15-degree box into two requests; gridMET daily->annual summing on a synthetic NetCDF; CHIRPS 1980 is NaN; Daymet polygon reprojection masks the right cells on a synthetic LCC raster. Acceptance: pytest passes offline and PRODUCTS lists all eight names. Small diff, no new dependencies.
 
 Item 4 of approved plan `peng-1184-5c519` on PENG-1184.
+
+--- Stranded work rescued 2026-12-12: 0 changed/untracked file(s), 1 unpushed commit(s) on luke/peng-1184-precip-homog-region-masks-and-ghcn-daily with no live owner. It is saved at refs/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b (bundle /home/luke/.local/state/luke-harness/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b.bundle). Finish it from there (git checkout refs/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b -- .), or close it with a reason. ---
 
 </details>
 
@@ -135,6 +141,8 @@ Tests tests/test_precip_homog_run.py: run main(['--region','iowa','--season','an
 
 Item 5 of approved plan `peng-1184-5c519` on PENG-1184.
 
+--- Stranded work rescued 2026-12-12: 0 changed/untracked file(s), 1 unpushed commit(s) on luke/peng-1184-precip-homog-region-masks-and-ghcn-daily with no live owner. It is saved at refs/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b (bundle /home/luke/.local/state/luke-harness/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b.bundle). Finish it from there (git checkout refs/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b -- .), or close it with a reason. ---
+
 </details>
 
 <details><summary>6. Replicate Diem's SE-US result, then run the Corn Belt screen and write the findings note</summary>
@@ -154,6 +162,8 @@ General worker job (no code PR). Run it on Luke's PC if the PC worker is availab
 
 Item 6 of approved plan `peng-1184-5c519` on PENG-1184.
 
+--- Stranded work rescued 2026-12-12: 0 changed/untracked file(s), 1 unpushed commit(s) on luke/peng-1184-precip-homog-region-masks-and-ghcn-daily with no live owner. It is saved at refs/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b (bundle /home/luke/.local/state/luke-harness/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b.bundle). Finish it from there (git checkout refs/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b -- .), or close it with a reason. ---
+
 </details>
 
 <details><summary>7. Decision note: what Corn Belt precipitation breaks mean for GeoSoil and Soilmetrix features</summary>
@@ -169,5 +179,7 @@ Item 6 of approved plan `peng-1184-5c519` on PENG-1184.
 General worker job (a written note, no code). Input: the Corn Belt findings note and results JSONs from the previous ticket. For each precipitation input in use today, say whether the measured breaks touch it and by how much, in the units that input actually uses: GeoSoil - TerraClimate 1991-2020 monthly normals (geosoil/features/climate.py, clim_ppt_*/clim_map; a step inside 1991-2020 shifts the normal by about step x fraction of years after the break), ERA5-Land monthly precipitation (data/extraction/extract_gee.py, reanalysis, not gauge-interpolated), CHIRPS daily event features for 2022 (data/extraction/extract_gee_dynamics.py); Soilmetrix - PRISM 30-year normals (services/lakehouse/scripts/acquire_covariate_rasters.py), NASA POWER PRECTOTCORR climatology (services/lakehouse/lakehouse/ml/covariates/nasa_power.py), the Open-Meteo forecast (no history, unaffected). Then propose zero or more concrete follow-ups, each with cost and expected effect, for example: pin a product or a cancelling pair for any trend feature; flag break years as low-trust in time-series features; switch nothing because the shift is below model noise. Cross-reference PENG-1188 (gridded-product-as-label audit) where it applies. Acceptance: a one-page note with a table (input, affected?, size, proposed action) that Luke can approve or reject line by line; it builds nothing.
 
 Item 7 of approved plan `peng-1184-5c519` on PENG-1184.
+
+--- Stranded work rescued 2026-12-12: 0 changed/untracked file(s), 1 unpushed commit(s) on luke/peng-1184-precip-homog-region-masks-and-ghcn-daily with no live owner. It is saved at refs/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b (bundle /home/luke/.local/state/luke-harness/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b.bundle). Finish it from there (git checkout refs/rescue/2026-12-12/soil-state-transformer--luke--peng-1184-precip-homog-region-masks-and-ghcn-daily-2b0975375b -- .), or close it with a reason. ---
 
 </details>
