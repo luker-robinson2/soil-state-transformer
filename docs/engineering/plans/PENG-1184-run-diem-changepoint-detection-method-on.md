@@ -2,7 +2,7 @@
 
 Plan `peng-1184-5c519`, approved 2026-12-12 by Luke in the Plan Inbox. Linear: https://linear.app/aiterra-ag/issue/PENG-1184/run-diem-changepoint-detection-method-on-corn-belt-gridded. Built by luke-harness; this file is its record.
 
-**Status:** approved; 2 of 7 items done.
+**Status:** approved; 3 of 7 items done.
 
 Item statuses: `done` = built and its PR opened (the PR column says whether it merged, as GitHub showed it when this file was written); `queued`, `building`, `waiting`, `parked` = not built yet; `dropped` = not built, by decision.
 
@@ -21,7 +21,7 @@ Builds Diem's 2026 changepoint test into GeoSoil as a small tested module. It ch
 
 | # | Item | Status | PR |
 |---|---|---|---|
-| 1 | precip_homog: Diem changepoint statistics core (residual-mass, Mann-Whitney scan, Kendall-Theil) | queued |  |
+| 1 | precip_homog: Diem changepoint statistics core (residual-mass, Mann-Whitney scan, Kendall-Theil) | done | https://github.com/luker-robinson2/soil-state-transformer/pull/6 (open, not merged) |
 | 2 | precip_homog: region masks and GHCN-Daily COOP reference series | done | https://github.com/luker-robinson2/soil-state-transformer/pull/6 (open, not merged) |
 | 3 | precip_homog: product fetchers A (PRISM AN, PRISM LT, nClimGrid, TerraClimate) as regional area-means | done | https://github.com/luker-robinson2/soil-state-transformer/pull/6 (open, not merged) |
 | 4 | precip_homog: product fetchers B (Daymet, gridMET, CHIRPS, NASA POWER) | queued |  |
