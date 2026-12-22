@@ -12,7 +12,7 @@ Item statuses: `done` = built and its PR opened (the PR column says whether it m
 |---|---|---|---|
 | 1 | GeoSoil: two-pool OU model module (stationary ACF, bi-exponential A_LU, tied/free rates) | waiting |  |
 | 2 | GeoSoil: LUCAS 2009/2015 OC/pH/P/K revisit panel from the OSSL files already on disk | parked |  |
-| 3 | GeoSoil: LUCAS land-use strata and conversions from the CC-BY harmonised land-cover tables | parked |  |
+| 3 | GeoSoil: LUCAS land-use strata and conversions from the CC-BY harmonised land-cover tables | queued |  |
 | 4 | GeoSoil: identifiability simulation for the two-pool OU under LUCAS survey designs | queued |  |
 | 5 | GeoSoil: land-use-stratified OU fit on public LUCAS 2009-2015 (tied rates, OC bi-exponential) | superseded |  |
 | 6 | GeoSoil: in-repo method note for the temporal OU model (unified rate, bi-exponential A_LU) | queued |  |
