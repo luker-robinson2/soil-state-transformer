@@ -5,7 +5,7 @@
 # status:  lead      -> found, not checked
 #          verified  -> count, license and access checked on `checked`
 #          ingested  -> loader merged; `loader` points at it
-# role:    label | pseudo_label (pretraining ablation only, never evaluation) | input | embedding | model
+# role:    label | pseudo_label (pretraining ablation only, never evaluation) | input | covariate | embedding | model
 # redistribute: may derived rows be committed to this public repo?
 
 sources:
@@ -70,8 +70,20 @@ sources:
     access: https://esdac.jrc.ec.europa.eu/content/lucas-2022-topsoil-data (2022 public likely Q1 2027, registration)
     status: verified
     checked: 2026-11-16
-    notes: transfer test only; never commit rows
+    notes: "transfer test only; never commit rows. 2009+2015 available via OSSL LUCAS.SSL (panel loader geosoil/corpus/lucas_soil_chem.py); 2018/2022 still ESDAC"
     requested: "2026-11-16 (email to ec-esdac@ec.europa.eu: 2022 early access, 2009-2018 process, model-weight release terms)"
+
+  - id: lucas_landcover
+    name: LUCAS harmonised land cover / land use 2006-2018 (d'Andrimont et al. 2020, Sci Data 7:352)
+    role: covariate
+    size: "5 rounds, ~33 MB zip each"
+    license: CC-BY-4.0, (c) European Union
+    redistribute: true with attribution
+    access: "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/LUCAS/LUCAS_harmonised/1_table/lucas_harmo_uf_<YEAR>.zip"
+    status: ingested
+    checked: 2026-12-22
+    loader: geosoil/corpus/lucas_landcover.py
+    notes: "per-point land-cover strata and interval-censored conversions for the LUCAS soil revisit fit; header not yet checked against the real files"
 
   - id: usgs_ds801
     name: USGS Geochemical and mineralogical data for soils of the conterminous US (DS 801)
