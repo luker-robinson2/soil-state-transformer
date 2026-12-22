@@ -11,9 +11,9 @@ Item statuses: `done` = built and its PR opened (the PR column says whether it m
 | # | Item | Status | PR |
 |---|---|---|---|
 | 1 | GeoSoil train_c1: eval-fold subset, out-of-fold prediction output and a divergence guard | parked |  |
-| 2 | GeoSoil sweep_c1.py search: seeded lr/weight-decay sweep of the C1 MLP on two spatial folds | queued |  |
-| 3 | GeoSoil sweep_c1 confirm: default vs best lr/wd on unseen folds, paired against default and LightGBM | queued |  |
-| 4 | GeoSoil sweep_c1.sbatch for the Alpine H200 slice, plus README and ROADMAP usage line | queued |  |
+| 2 | GeoSoil sweep_c1.py search: seeded lr/weight-decay sweep of the C1 MLP on two spatial folds | waiting |  |
+| 3 | GeoSoil sweep_c1 confirm: default vs best lr/wd on unseen folds, paired against default and LightGBM | waiting |  |
+| 4 | GeoSoil sweep_c1.sbatch for the Alpine H200 slice, plus README and ROADMAP usage line | waiting |  |
 
 ## Item details
 
