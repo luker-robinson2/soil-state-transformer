@@ -6,15 +6,11 @@ Plan `peng-1203-d09d1`, approved 2026-12-11 by the harness in night mode (under 
 
 Item statuses: `done` = built and its PR opened (the PR column says whether it merged, as GitHub showed it when this file was written); `queued`, `building`, `waiting`, `parked` = not built yet; `dropped` = not built, by decision.
 
-## Summary
-
-GeoSoil's neural net trails LightGBM by 0.03-0.05 R² on all ten soil targets, and it has only ever run with one learning rate and weight decay. A 12-trial sweep, searched on two spatial folds and confirmed on the other three against LightGBM, shows whether part of that gap is an optimizer setting rather than the architecture. Four small tickets, no new dependencies, about 3-5 hours on one Alpine H200 slice.
-
 ## Items
 
 | # | Item | Status | PR |
 |---|---|---|---|
-| 1 | GeoSoil train_c1: eval-fold subset, out-of-fold prediction output and a divergence guard | queued |  |
+| 1 | GeoSoil train_c1: eval-fold subset, out-of-fold prediction output and a divergence guard | parked |  |
 | 2 | GeoSoil sweep_c1.py search: seeded lr/weight-decay sweep of the C1 MLP on two spatial folds | queued |  |
 | 3 | GeoSoil sweep_c1 confirm: default vs best lr/wd on unseen folds, paired against default and LightGBM | queued |  |
 | 4 | GeoSoil sweep_c1.sbatch for the Alpine H200 slice, plus README and ROADMAP usage line | queued |  |
