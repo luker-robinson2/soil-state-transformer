@@ -2,7 +2,7 @@
 
 Plan `peng-1388-d6d8a`, approved 2026-12-20 by Luke in the Plan Inbox. Linear: https://linear.app/aiterra-ag/issue/PENG-1388/fit-a-lut-as-bi-exponential-and-unify-rate-with-stationary-ou-8. Built by luke-harness; this file is its record.
 
-**Status:** approved; 1 of 7 items done.
+**Status:** approved; 2 of 7 items done.
 
 Item statuses: `done` = built and its PR opened (the PR column says whether it merged, as GitHub showed it when this file was written); `queued`, `building`, `waiting`, `parked` = not built yet; `dropped` = not built, by decision.
 
@@ -23,7 +23,7 @@ The ticket assumed this fit waits on ESDAC, but the public soil library GeoSoil 
 |---|---|---|---|
 | 1 | GeoSoil: two-pool OU model module (stationary ACF, bi-exponential A_LU, tied/free rates) | waiting |  |
 | 2 | GeoSoil: LUCAS 2009/2015 OC/pH/P/K revisit panel from the OSSL files already on disk | done | https://github.com/luker-robinson2/soil-state-transformer/pull/7 (open, not merged) |
-| 3 | GeoSoil: LUCAS land-use strata and conversions from the CC-BY harmonised land-cover tables | queued |  |
+| 3 | GeoSoil: LUCAS land-use strata and conversions from the CC-BY harmonised land-cover tables | done | https://github.com/luker-robinson2/soil-state-transformer/pull/7 (open, not merged) |
 | 4 | GeoSoil: identifiability simulation for the two-pool OU under LUCAS survey designs | queued |  |
 | 5 | GeoSoil: land-use-stratified OU fit on public LUCAS 2009-2015 (tied rates, OC bi-exponential) | superseded |  |
 | 6 | GeoSoil: in-repo method note for the temporal OU model (unified rate, bi-exponential A_LU) | queued |  |
