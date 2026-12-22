@@ -70,7 +70,7 @@ sources:
     access: https://esdac.jrc.ec.europa.eu/content/lucas-2022-topsoil-data (2022 public likely Q1 2027, registration)
     status: verified
     checked: 2026-11-16
-    notes: transfer test only; never commit rows
+    notes: "transfer test only; never commit rows. 2009+2015 available via OSSL LUCAS.SSL (panel loader geosoil/corpus/lucas_soil_chem.py); 2018/2022 still ESDAC"
     requested: "2026-11-16 (email to ec-esdac@ec.europa.eu: 2022 early access, 2009-2018 process, model-weight release terms)"
 
   - id: usgs_ds801
