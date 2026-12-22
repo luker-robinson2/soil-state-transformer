@@ -24,9 +24,9 @@ The ticket assumed this fit waits on ESDAC, but the public soil library GeoSoil 
 | 1 | GeoSoil: two-pool OU model module (stationary ACF, bi-exponential A_LU, tied/free rates) | waiting |  |
 | 2 | GeoSoil: LUCAS 2009/2015 OC/pH/P/K revisit panel from the OSSL files already on disk | done | https://github.com/luker-robinson2/soil-state-transformer/pull/7 (open, not merged) |
 | 3 | GeoSoil: LUCAS land-use strata and conversions from the CC-BY harmonised land-cover tables | done | https://github.com/luker-robinson2/soil-state-transformer/pull/7 (open, not merged) |
-| 4 | GeoSoil: identifiability simulation for the two-pool OU under LUCAS survey designs | queued |  |
+| 4 | GeoSoil: identifiability simulation for the two-pool OU under LUCAS survey designs | waiting |  |
 | 5 | GeoSoil: land-use-stratified OU fit on public LUCAS 2009-2015 (tied rates, OC bi-exponential) | superseded |  |
-| 6 | GeoSoil: in-repo method note for the temporal OU model (unified rate, bi-exponential A_LU) | queued |  |
+| 6 | GeoSoil: in-repo method note for the temporal OU model (unified rate, bi-exponential A_LU) | waiting |  |
 | 7 | GeoSoil: two-pool fit for pH, P and K as well as OC | waiting |  |
 
 ## Item details
