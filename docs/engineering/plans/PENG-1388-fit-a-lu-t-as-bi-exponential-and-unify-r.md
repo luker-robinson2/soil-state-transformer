@@ -2,20 +2,31 @@
 
 Plan `peng-1388-d6d8a`, approved 2026-12-20 by Luke in the Plan Inbox. Linear: https://linear.app/aiterra-ag/issue/PENG-1388/fit-a-lut-as-bi-exponential-and-unify-rate-with-stationary-ou-8. Built by luke-harness; this file is its record.
 
-**Status:** approved; 0 of 7 items done.
+**Status:** approved; 1 of 7 items done.
 
 Item statuses: `done` = built and its PR opened (the PR column says whether it merged, as GitHub showed it when this file was written); `queued`, `building`, `waiting`, `parked` = not built yet; `dropped` = not built, by decision.
+
+## Summary
+
+The ticket assumed this fit waits on ESDAC, but the public soil library GeoSoil already downloaded holds LUCAS chemistry for 2009 and 2015: 14,947 points with carbon, pH, P and K in both years. The plan builds the corrected model (one shared rate, two-pool carbon), the land-use strata from free EU land-cover tables, a check of what the survey can actually measure, and a first fit. Six tickets, about 1,290 lines in your GeoSoil repo; ESDAC only adds the 2018 round later.
+
+## Luke's decisions
+
+- Build on the public 2009/2015 LUCAS data now, or keep waiting for ESDAC?: **Build now on public 2009/2015 data; add 2018 later**
+- Hard-wire the shared rate, or fit shared vs free and let the data choose?: **Fit both; shared rate is the headline, free is the check**
+- Which soil properties get the two-pool (bi-exponential) curve?: **All four properties get two pools**
+- When should this run, given GeoSoil isn't in the current focus split?: **Queue at lowest priority behind focus work**
 
 ## Items
 
 | # | Item | Status | PR |
 |---|---|---|---|
 | 1 | GeoSoil: two-pool OU model module (stationary ACF, bi-exponential A_LU, tied/free rates) | waiting |  |
-| 2 | GeoSoil: LUCAS 2009/2015 OC/pH/P/K revisit panel from the OSSL files already on disk | parked |  |
-| 3 | GeoSoil: LUCAS land-use strata and conversions from the CC-BY harmonised land-cover tables | parked |  |
-| 4 | GeoSoil: identifiability simulation for the two-pool OU under LUCAS survey designs | waiting |  |
+| 2 | GeoSoil: LUCAS 2009/2015 OC/pH/P/K revisit panel from the OSSL files already on disk | done | https://github.com/luker-robinson2/soil-state-transformer/pull/7 (open, not merged) |
+| 3 | GeoSoil: LUCAS land-use strata and conversions from the CC-BY harmonised land-cover tables | queued |  |
+| 4 | GeoSoil: identifiability simulation for the two-pool OU under LUCAS survey designs | queued |  |
 | 5 | GeoSoil: land-use-stratified OU fit on public LUCAS 2009-2015 (tied rates, OC bi-exponential) | superseded |  |
-| 6 | GeoSoil: in-repo method note for the temporal OU model (unified rate, bi-exponential A_LU) | waiting |  |
+| 6 | GeoSoil: in-repo method note for the temporal OU model (unified rate, bi-exponential A_LU) | queued |  |
 | 7 | GeoSoil: two-pool fit for pH, P and K as well as OC | waiting |  |
 
 ## Item details
